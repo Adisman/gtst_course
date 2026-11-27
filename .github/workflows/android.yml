@@ -5,6 +5,9 @@ on:
     branches: ['**']
   workflow_dispatch:
 
+permissions:
+  contents: write   # needed to publish the APK as a GitHub Release
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -23,3 +26,15 @@ jobs:
         with:
           name: rewrite-keyboard-apk
           path: app/build/outputs/apk/**/*.apk
+      - name: Rename APK for download
+        run: cp app/build/outputs/apk/release/app-release.apk RewriteKeyboard.apk
+      # Publishes a stable download link:
+      # https://github.com/<owner>/<repo>/releases/download/apk-latest/RewriteKeyboard.apk
+      - name: Publish APK as a release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: apk-latest
+          name: Rewrite Keyboard (latest build)
+          body: Latest APK built from ${{ github.ref_name }} @ ${{ github.sha }}. Download RewriteKeyboard.apk below and open it on your Android phone.
+          files: RewriteKeyboard.apk
+          make_latest: true

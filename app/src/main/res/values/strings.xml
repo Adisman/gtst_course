@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rewrite Keyboard</string>
+    <string name="ime_name">Rewrite Keyboard</string>
+    <string name="saved">Saved</string>
+    <string name="setup_intro">An AI writing keyboard. Type, then tap Paraphrase, Fix grammar, Formal, Friendly, Shorten or Expand to rewrite the selected text (or the whole field).</string>
+    <string name="step1">1. Turn on Rewrite Keyboard in system settings</string>
+    <string name="step2">2. Switch to Rewrite Keyboard</string>
+    <string name="step3">3. Enter your Claude API key (console.anthropic.com)</string>
+    <string name="model_label">Model</string>
+    <string name="privacy">Only text you send with a toolbar button leaves your phone; it goes straight to the Claude API with your key. Normal typing is never sent anywhere.</string>
+</resources>

@@ -3,10 +3,19 @@
     <string name="app_name">Rewrite Keyboard</string>
     <string name="ime_name">Rewrite Keyboard</string>
     <string name="saved">Saved</string>
-    <string name="setup_intro">An AI writing keyboard. Type, then tap Paraphrase, Fix grammar, Formal, Friendly, Shorten or Expand to rewrite the selected text (or the whole field).</string>
+    <string name="save">Save</string>
+    <string name="setup_intro">An AI writing keyboard with emoji. Type, then tap Paraphrase, Fix grammar, Formal, Friendly, Shorten or Expand to rewrite the selected text (or the whole field).</string>
     <string name="step1">1. Turn on Rewrite Keyboard in system settings</string>
     <string name="step2">2. Switch to Rewrite Keyboard</string>
+    <string name="section_ai">AI writing</string>
     <string name="step3">3. Enter your Claude API key (console.anthropic.com)</string>
     <string name="model_label">Model</string>
-    <string name="privacy">Only text you send with a toolbar button leaves your phone; it goes straight to the Claude API with your key. Normal typing is never sent anywhere.</string>
+    <string name="section_look">Look &amp; layout (applies instantly)</string>
+    <string name="theme_label">Theme</string>
+    <string name="layout_label">Keyboard layout</string>
+    <string name="height_label">Key height</string>
+    <string name="number_row">Show number row</string>
+    <string name="haptic">Vibrate on key press</string>
+    <string name="tips">Tips: tap ☺ for emoji (Unicode Emoji 18.0) and long-press an emoji for skin tones. Long-press a letter for accents (é, ñ, ü…) or . for punctuation. Long-press space to switch keyboards, and long-press ⌫ to delete a word.</string>
+    <string name="privacy">Text only leaves your phone when you tap an AI button, and it goes straight to the Claude API with your key. Normal typing is never sent anywhere.</string>
 </resources>

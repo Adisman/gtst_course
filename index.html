@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="claude:viewport-fit-sides" content="cover">
   <title>Fieldnote — Offline-first data collection for field teams</title>
   <meta name="description" content="Fieldnote lets field teams collect clean data anywhere, even without signal, and syncs it the moment they're back online.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,6 +14,7 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
   <!-- SVG icon sprite (Lucide-style, 24px stroke icons) -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -58,14 +60,14 @@
   <main id="main">
     <!-- Hero -->
     <section class="hero">
-      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="aurora" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
       <div class="container hero-grid">
-        <div class="hero-copy reveal">
+        <div class="hero-copy">
           <p class="eyebrow"><svg class="icon icon-sm"><use href="#i-wifi-off"/></svg> Works with zero bars</p>
           <h1>Collect clean field data anywhere. <span class="text-gradient">Sync it when you're back.</span></h1>
           <p class="lead">Fieldnote gives survey teams, inspectors and health workers smart offline forms, GPS tagging and live dashboards, so no record gets lost between the field and the office.</p>
           <div class="hero-ctas">
-            <a class="btn btn-accent btn-lg" href="#signup">Start free for 14 days <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-accent btn-lg btn-shine" href="#signup">Start free for 14 days <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
             <a class="btn btn-outline btn-lg" href="#how">See how it works</a>
           </div>
           <ul class="hero-points">
@@ -76,7 +78,8 @@
         </div>
 
         <!-- Product mockup -->
-        <div class="hero-visual reveal" aria-label="Preview of the Fieldnote dashboard" role="img">
+        <div class="hero-visual" aria-label="Preview of the Fieldnote dashboard" role="img">
+          <div class="tilt">
           <div class="glass mock">
             <div class="mock-top">
               <span class="dot"></span><span class="dot"></span><span class="dot"></span>
@@ -90,12 +93,15 @@
             <svg class="mock-chart" viewBox="0 0 320 110" preserveAspectRatio="none" aria-hidden="true">
               <defs>
                 <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#2563EB" stop-opacity=".28"/>
-                  <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+                  <stop offset="0" stop-color="#3b82f6" stop-opacity=".35"/>
+                  <stop offset=".6" stop-color="#06b6d4" stop-opacity=".12"/>
+                  <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
                 </linearGradient>
               </defs>
-              <path d="M0 90 L40 78 L80 82 L120 60 L160 64 L200 40 L240 46 L280 22 L320 18 L320 110 L0 110Z" fill="url(#fill)"/>
-              <path class="chart-line" d="M0 90 L40 78 L80 82 L120 60 L160 64 L200 40 L240 46 L280 22 L320 18" fill="none" stroke="#2563EB" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+              <path class="chart-fill" d="M0 90 L40 78 L80 82 L120 60 L160 64 L200 40 L240 46 L280 22 L320 18 L320 110 L0 110Z"/>
+              <path class="chart-line" d="M0 90 L40 78 L80 82 L120 60 L160 64 L200 40 L240 46 L280 22 L320 18" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+              <circle class="chart-pulse" cx="316" cy="19" r="5"/>
+              <circle class="chart-dot" cx="316" cy="19" r="5"/>
             </svg>
             <ul class="mock-list">
               <li><span class="badge badge-ok">Synced</span> Kisumu North · 212 forms</li>
@@ -106,6 +112,7 @@
             <svg class="icon"><use href="#i-refresh"/></svg>
             <div><strong>48 records</strong><span>will sync when online</span></div>
           </div>
+          </div>
         </div>
       </div>
     </section>
@@ -114,14 +121,17 @@
     <section class="proof" aria-label="Trusted by">
       <div class="container">
         <p class="proof-title">Trusted by 1,200+ field teams in 40 countries</p>
-        <ul class="proof-logos">
-          <li>Northwind Health</li><li>Atlas Surveys</li><li>Greenline NGO</li><li>Meridian Labs</li><li>Openfield</li>
-        </ul>
+        <div class="marquee">
+          <ul class="proof-logos">
+            <li>Northwind Health</li><li>Atlas Surveys</li><li>Greenline NGO</li><li>Meridian Labs</li><li>Openfield</li><li>Riverbend Trust</li>
+            <li aria-hidden="true">Northwind Health</li><li aria-hidden="true">Atlas Surveys</li><li aria-hidden="true">Greenline NGO</li><li aria-hidden="true">Meridian Labs</li><li aria-hidden="true">Openfield</li><li aria-hidden="true">Riverbend Trust</li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <!-- Features -->
-    <section class="section" id="features">
+    <section class="section section-field" id="features">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">Features</p>
@@ -129,32 +139,32 @@
           <p class="lead">Built for places with patchy signal, long days and zero tolerance for lost data.</p>
         </div>
         <div class="feature-grid">
-          <article class="card feature reveal">
+          <article class="card glass feature spotlight reveal">
             <span class="feature-icon"><svg class="icon"><use href="#i-wifi-off"/></svg></span>
             <h3>Truly offline</h3>
             <p>Forms, lookups and media work without a connection. Records are encrypted on the device and queued safely.</p>
           </article>
-          <article class="card feature reveal">
+          <article class="card glass feature spotlight reveal">
             <span class="feature-icon"><svg class="icon"><use href="#i-check-circle"/></svg></span>
             <h3>Smart validation</h3>
             <p>Skip logic, range checks and required fields catch mistakes while the respondent is still in front of you.</p>
           </article>
-          <article class="card feature reveal">
+          <article class="card glass feature spotlight reveal">
             <span class="feature-icon"><svg class="icon"><use href="#i-map"/></svg></span>
             <h3>GPS &amp; photo capture</h3>
             <p>Every submission can carry location, timestamps and photos, so supervisors can verify work in seconds.</p>
           </article>
-          <article class="card feature reveal">
+          <article class="card glass feature spotlight reveal">
             <span class="feature-icon"><svg class="icon"><use href="#i-chart"/></svg></span>
             <h3>Live dashboards</h3>
             <p>Watch progress by team, region or question the moment data syncs. Export to CSV, Excel or your BI tool.</p>
           </article>
-          <article class="card feature reveal">
+          <article class="card glass feature spotlight reveal">
             <span class="feature-icon"><svg class="icon"><use href="#i-users"/></svg></span>
             <h3>Team management</h3>
             <p>Assign forms and areas, set roles and track who collected what, with a clear audit trail.</p>
           </article>
-          <article class="card feature reveal">
+          <article class="card glass feature spotlight reveal">
             <span class="feature-icon"><svg class="icon"><use href="#i-shield"/></svg></span>
             <h3>Secure by default</h3>
             <p>End-to-end encryption, single sign-on and data residency options for sensitive programs.</p>
@@ -164,24 +174,24 @@
     </section>
 
     <!-- How it works -->
-    <section class="section section-muted" id="how">
+    <section class="section" id="how">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">How it works</p>
           <h2>Up and running in an afternoon</h2>
         </div>
         <ol class="steps">
-          <li class="step reveal">
+          <li class="step glass spotlight reveal">
             <span class="step-num" aria-hidden="true">1</span>
             <h3>Build your form</h3>
             <p>Drag in questions or import an existing XLSForm. Add logic and validation without code.</p>
           </li>
-          <li class="step reveal">
+          <li class="step glass spotlight reveal">
             <span class="step-num" aria-hidden="true">2</span>
             <h3>Send it to the field</h3>
             <p>Teams download forms once on Wi-Fi, then collect for days without a signal.</p>
           </li>
-          <li class="step reveal">
+          <li class="step glass spotlight reveal">
             <span class="step-num" aria-hidden="true">3</span>
             <h3>See results instantly</h3>
             <p>Data syncs automatically and shows up on your dashboards, cleaned and ready to analyse.</p>
@@ -197,12 +207,13 @@
           <p class="eyebrow">Pricing</p>
           <h2>Simple plans that grow with your program</h2>
           <div class="billing-toggle" role="group" aria-label="Billing period">
+            <span class="toggle-pill" aria-hidden="true"></span>
             <button type="button" class="toggle-btn is-active" data-billing="monthly" aria-pressed="true">Monthly</button>
             <button type="button" class="toggle-btn" data-billing="yearly" aria-pressed="false">Yearly <span class="save">Save 20%</span></button>
           </div>
         </div>
         <div class="pricing-grid">
-          <article class="card plan reveal">
+          <article class="card plan spotlight reveal">
             <h3>Starter</h3>
             <p class="plan-desc">For pilots and small studies.</p>
             <p class="price"><span class="amount" data-monthly="0" data-yearly="0">$0</span><span class="per">/ month</span></p>
@@ -226,7 +237,7 @@
             </ul>
             <a class="btn btn-accent btn-block" href="#signup">Start free trial</a>
           </article>
-          <article class="card plan reveal">
+          <article class="card plan spotlight reveal">
             <h3>Organization</h3>
             <p class="plan-desc">For national programs and NGOs.</p>
             <p class="price"><span class="amount amount-text">Custom</span></p>
@@ -242,7 +253,7 @@
     </section>
 
     <!-- Testimonial -->
-    <section class="section section-muted" aria-label="Customer story">
+    <section class="section section-field" aria-label="Customer story">
       <div class="container">
         <figure class="glass quote reveal">
           <blockquote>
@@ -285,10 +296,10 @@
     </section>
 
     <!-- CTA / signup -->
-    <section class="section cta-section" id="signup">
+    <section class="cta-wrap" id="signup">
       <div class="container">
-        <div class="cta glass reveal">
-          <div>
+        <div class="cta reveal">
+          <div class="cta-copy">
             <h2>Start collecting better data this week</h2>
             <p>Free for 14 days. Set up your first form in under 10 minutes.</p>
           </div>
@@ -296,7 +307,7 @@
             <label for="email">Work email</label>
             <div class="field-row">
               <input id="email" name="email" type="email" autocomplete="email" placeholder="you@organization.org" required aria-describedby="email-msg">
-              <button class="btn btn-accent" type="submit">Get started</button>
+              <button class="btn btn-accent btn-shine" type="submit">Get started</button>
             </div>
             <p class="field-msg" id="email-msg" aria-live="polite"></p>
           </form>

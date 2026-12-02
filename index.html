@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fieldnote — Offline-first data collection for field teams</title>
+  <meta name="description" content="Fieldnote lets field teams collect clean data anywhere, even without signal, and syncs it the moment they're back online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- SVG icon sprite (Lucide-style, 24px stroke icons) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wifi-off" viewBox="0 0 24 24"><path d="M12 20h.01M8.5 16.43a5 5 0 0 1 7 0M2 8.82a15 15 0 0 1 4.17-2.65M10.66 5c4.01-.36 8.14.9 11.34 3.76M16.85 11.25a10 10 0 0 1 2.22 1.68M5 13a10 10 0 0 1 5.24-2.76M2 2l20 20"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-15.36 6.36L3 16M3 12a9 9 0 0 1 15.36-6.36L21 8M21 3v5h-5M3 21v-5h5"/></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="#top" aria-label="Fieldnote home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 20V6a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M8 13l3 3 5-6"/></svg>
+        </span>
+        Fieldnote
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <svg class="icon"><use href="#i-menu"/></svg>
+      </button>
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="btn btn-ghost" href="#signup">Sign in</a>
+          <a class="btn btn-primary" href="#signup">Start free</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><svg class="icon icon-sm"><use href="#i-wifi-off"/></svg> Works with zero bars</p>
+          <h1>Collect clean field data anywhere. <span class="text-gradient">Sync it when you're back.</span></h1>
+          <p class="lead">Fieldnote gives survey teams, inspectors and health workers smart offline forms, GPS tagging and live dashboards, so no record gets lost between the field and the office.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-accent btn-lg" href="#signup">Start free for 14 days <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-outline btn-lg" href="#how">See how it works</a>
+          </div>
+          <ul class="hero-points">
+            <li><svg class="icon icon-sm"><use href="#i-check"/></svg> No credit card</li>
+            <li><svg class="icon icon-sm"><use href="#i-check"/></svg> Android, iOS &amp; web</li>
+            <li><svg class="icon icon-sm"><use href="#i-check"/></svg> Cancel anytime</li>
+          </ul>
+        </div>
+
+        <!-- Product mockup -->
+        <div class="hero-visual reveal" aria-label="Preview of the Fieldnote dashboard" role="img">
+          <div class="glass mock">
+            <div class="mock-top">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="mock-title">Household survey · Week 12</span>
+            </div>
+            <div class="mock-stats">
+              <div class="stat"><span class="stat-label">Submissions</span><span class="stat-value" data-count="4826">0</span></div>
+              <div class="stat"><span class="stat-label">Teams active</span><span class="stat-value" data-count="38">0</span></div>
+              <div class="stat"><span class="stat-label">Error rate</span><span class="stat-value">0.4%</span></div>
+            </div>
+            <svg class="mock-chart" viewBox="0 0 320 110" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#2563EB" stop-opacity=".28"/>
+                  <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path d="M0 90 L40 78 L80 82 L120 60 L160 64 L200 40 L240 46 L280 22 L320 18 L320 110 L0 110Z" fill="url(#fill)"/>
+              <path class="chart-line" d="M0 90 L40 78 L80 82 L120 60 L160 64 L200 40 L240 46 L280 22 L320 18" fill="none" stroke="#2563EB" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+            </svg>
+            <ul class="mock-list">
+              <li><span class="badge badge-ok">Synced</span> Kisumu North · 212 forms</li>
+              <li><span class="badge badge-wait">Queued</span> Upland team · 48 forms offline</li>
+            </ul>
+          </div>
+          <div class="glass float-card">
+            <svg class="icon"><use href="#i-refresh"/></svg>
+            <div><strong>48 records</strong><span>will sync when online</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social proof -->
+    <section class="proof" aria-label="Trusted by">
+      <div class="container">
+        <p class="proof-title">Trusted by 1,200+ field teams in 40 countries</p>
+        <ul class="proof-logos">
+          <li>Northwind Health</li><li>Atlas Surveys</li><li>Greenline NGO</li><li>Meridian Labs</li><li>Openfield</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Features</p>
+          <h2>Everything your team needs, from the first tap to the final report</h2>
+          <p class="lead">Built for places with patchy signal, long days and zero tolerance for lost data.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="card feature reveal">
+            <span class="feature-icon"><svg class="icon"><use href="#i-wifi-off"/></svg></span>
+            <h3>Truly offline</h3>
+            <p>Forms, lookups and media work without a connection. Records are encrypted on the device and queued safely.</p>
+          </article>
+          <article class="card feature reveal">
+            <span class="feature-icon"><svg class="icon"><use href="#i-check-circle"/></svg></span>
+            <h3>Smart validation</h3>
+            <p>Skip logic, range checks and required fields catch mistakes while the respondent is still in front of you.</p>
+          </article>
+          <article class="card feature reveal">
+            <span class="feature-icon"><svg class="icon"><use href="#i-map"/></svg></span>
+            <h3>GPS &amp; photo capture</h3>
+            <p>Every submission can carry location, timestamps and photos, so supervisors can verify work in seconds.</p>
+          </article>
+          <article class="card feature reveal">
+            <span class="feature-icon"><svg class="icon"><use href="#i-chart"/></svg></span>
+            <h3>Live dashboards</h3>
+            <p>Watch progress by team, region or question the moment data syncs. Export to CSV, Excel or your BI tool.</p>
+          </article>
+          <article class="card feature reveal">
+            <span class="feature-icon"><svg class="icon"><use href="#i-users"/></svg></span>
+            <h3>Team management</h3>
+            <p>Assign forms and areas, set roles and track who collected what, with a clear audit trail.</p>
+          </article>
+          <article class="card feature reveal">
+            <span class="feature-icon"><svg class="icon"><use href="#i-shield"/></svg></span>
+            <h3>Secure by default</h3>
+            <p>End-to-end encryption, single sign-on and data residency options for sensitive programs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section section-muted" id="how">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">How it works</p>
+          <h2>Up and running in an afternoon</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Build your form</h3>
+            <p>Drag in questions or import an existing XLSForm. Add logic and validation without code.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Send it to the field</h3>
+            <p>Teams download forms once on Wi-Fi, then collect for days without a signal.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>See results instantly</h3>
+            <p>Data syncs automatically and shows up on your dashboards, cleaned and ready to analyse.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Pricing</p>
+          <h2>Simple plans that grow with your program</h2>
+          <div class="billing-toggle" role="group" aria-label="Billing period">
+            <button type="button" class="toggle-btn is-active" data-billing="monthly" aria-pressed="true">Monthly</button>
+            <button type="button" class="toggle-btn" data-billing="yearly" aria-pressed="false">Yearly <span class="save">Save 20%</span></button>
+          </div>
+        </div>
+        <div class="pricing-grid">
+          <article class="card plan reveal">
+            <h3>Starter</h3>
+            <p class="plan-desc">For pilots and small studies.</p>
+            <p class="price"><span class="amount" data-monthly="0" data-yearly="0">$0</span><span class="per">/ month</span></p>
+            <ul class="plan-list">
+              <li><svg class="icon icon-sm"><use href="#i-check"/></svg> 3 collectors</li>
+              <li><svg class="icon icon-sm"><use href="#i-check"/></svg> 500 submissions / month</li>
+              <li><svg class="icon icon-sm"><use href="#i-check"/></svg> Offline forms &amp; GPS</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="#signup">Get started</a>
+          </article>
+          <article class="card plan plan-featured reveal">
+            <span class="plan-tag">Most popular</span>
+            <h3>Team</h3>
+            <p class="plan-desc">For growing field operations.</p>
+            <p class="price"><span class="amount" data-monthly="49" data-yearly="39">$49</span><span class="per">/ month</span></p>
+            <ul class="plan-list">
+              <li><svg class="icon icon-sm"><use href="#i-check"/></svg> 25 collectors</li>
+              <li><svg class="icon icon-sm"><use href="#i-check"/></svg> Unlimited submissions</li>
+              <li><svg class="icon icon-sm"><use href="#i-check"/></svg> Live dashboards &amp; exports</li>
+              <li><svg class="icon icon-sm"><use href="#i-check"/></svg> Roles &amp; audit trail</li>
+            </ul>
+            <a class="btn btn-accent btn-block" href="#signup">Start free trial</a>
+          </article>
+          <article class="card plan reveal">
+            <h3>Organization</h3>
+            <p class="plan-desc">For national programs and NGOs.</p>
+            <p class="price"><span class="amount amount-text">Custom</span></p>
+            <ul class="plan-list">
+              <li><svg class="icon icon-sm"><use href="#i-check"/></svg> Unlimited collectors</li>
+              <li><svg class="icon icon-sm"><use href="#i-check"/></svg> SSO &amp; data residency</li>
+              <li><svg class="icon icon-sm"><use href="#i-check"/></svg> Dedicated support</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="#signup">Talk to sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="section section-muted" aria-label="Customer story">
+      <div class="container">
+        <figure class="glass quote reveal">
+          <blockquote>
+            <p>“We used to lose a week of paper forms every rainy season. With Fieldnote our enumerators work offline for days, and the data is on our dashboard the evening they reach town.”</p>
+          </blockquote>
+          <figcaption>
+            <span class="avatar" aria-hidden="true">AM</span>
+            <span><strong>Amina M.</strong><br>Survey Coordinator, Greenline NGO</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container container-narrow">
+        <div class="section-head reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2>Questions, answered</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>How long can collectors work offline?</summary>
+            <p>As long as they need. Records are stored securely on the device and sync automatically the next time there's a connection.</p>
+          </details>
+          <details>
+            <summary>Can I import my existing forms?</summary>
+            <p>Yes. Fieldnote supports XLSForm, so most forms from other tools can be imported in a few clicks.</p>
+          </details>
+          <details>
+            <summary>Who owns the data?</summary>
+            <p>You do. You can export everything at any time, and Organization plans can choose where data is stored.</p>
+          </details>
+          <details>
+            <summary>Do you offer discounts for non-profits?</summary>
+            <p>Yes. Registered non-profits and academic projects get 40% off any paid plan.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA / signup -->
+    <section class="section cta-section" id="signup">
+      <div class="container">
+        <div class="cta glass reveal">
+          <div>
+            <h2>Start collecting better data this week</h2>
+            <p>Free for 14 days. Set up your first form in under 10 minutes.</p>
+          </div>
+          <form class="signup-form" novalidate>
+            <label for="email">Work email</label>
+            <div class="field-row">
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="you@organization.org" required aria-describedby="email-msg">
+              <button class="btn btn-accent" type="submit">Get started</button>
+            </div>
+            <p class="field-msg" id="email-msg" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V6a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M8 13l3 3 5-6"/></svg></span>
+          Fieldnote
+        </a>
+        <p class="footer-note">Offline-first data collection for teams that work where the signal doesn't.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#signup">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Fieldnote. A fictional product made for a class project.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
